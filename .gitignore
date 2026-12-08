@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.pytest-week2-*/
+.ipynb_checkpoints/
+.audit-runs/
+data/input/*
+data/metadata/*
+outputs/
+docs/*.docx
+docs/*.doc
+.env
+.env.*
+*.key
+*.pem
+credentials*.json
